@@ -29,7 +29,7 @@ function Contact() {
           </li>
           <li className={listStyle}>
             <span>Τρίτη</span>
-            <span>10:00 - 20:00</span>
+            <span>10:00 - 18:00</span>
           </li>
 
           <li className={listStyle}>
@@ -38,11 +38,11 @@ function Contact() {
           </li>
           <li className={listStyle}>
             <span>Πέμπτη</span>
-            <span>10:00 - 20:00</span>
+            <span>10:00 - 18:00</span>
           </li>
           <li className={listStyle}>
             <span>Παρασκευή</span>
-            <span>10:00 - 20:00</span>
+            <span>10:00 - 18:00</span>
           </li>
           <li className={listStyle}>
             <span>Σάββατο</span>
